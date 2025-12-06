@@ -1,15 +1,26 @@
-# Python
-_pycache_/
+# --- Python ---
+__pycache__/
 *.pyc
+*.pyo
+*.pyd
 
-# Virtual environment
+# --- Virtual Environment ---
 venv/
 
-# Models
-models/
-
-# Data (optional)
-data/*.csv
-
-# Jupyter checkpoints
+# --- Jupyter Notebooks ---
 .ipynb_checkpoints/
+
+# --- Data (keep folder, ignore large data files) ---
+data/*
+!data/.gitkeep
+
+# --- Models (keep folder, ignore model files) ---
+models/*
+!models/.gitkeep
+
+# --- Results (optional, often generated) ---
+results/*
+!results/.gitkeep
+
+# --- VS Code ---
+.vscode/
